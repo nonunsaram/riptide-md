@@ -1,0 +1,9 @@
+{
+  "sha256": "66be39aa10dbdac31e74f354494511912b2b4755ea6a7f7d4978d523f53dbc85",
+  "core": "Genesis Plus GX v1.7.4 51348f6",
+  "refresh": 59.92274340431231,
+  "rate": 44100.0,
+  "frames": 5952,
+  "samples": 4380360,
+  "audio_sha256": "463173d4bf98787b23834177c7e9cbcab542a5942a14b243c12e3ff2a150e060"
+}
